@@ -1,0 +1,12 @@
+body {
+    background-color : black ;
+    color : white ;
+}
+
+.nim {
+     background-color: rgb(255, 0, 0);
+    color: black;
+    padding: 5px 100px;
+    display: inline-block;
+    width : 36% ;
+}
